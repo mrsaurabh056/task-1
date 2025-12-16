@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f4f6fb;
+}
+
+
+#top {
+  background-color: #1e293b;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+#top h1 {
+  font-size: 34px;
+}
+
+#top p {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+
+.box {
+  width: 80%;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.box h2 {
+  margin-bottom: 20px;
+}
+
+
+.about { background-color: #ffffff; }
+.education { background-color: #dbeafe; }
+.skills { background-color: #fef3c7; }
+.projects { background-color: #ede9fe; }
+.contact { background-color: #dcfce7; }
+
+
+.item {
+  background-color: white;
+  margin: 10px auto;
+  padding: 12px;
+  width: 70%;
+  border-radius: 8px;
+}
+
+
+#footer {
+  text-align: center;
+  padding: 20px;
+  color: gray;
+  font-size: 14px;
+}
